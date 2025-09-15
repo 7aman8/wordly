@@ -1,0 +1,66 @@
+{
+  "../../../../../@crx/manifest": {
+    "file": "assets/crx-manifest.js-BBM7LuOx.js",
+    "name": "crx-manifest.js",
+    "src": "../../../../../@crx/manifest",
+    "isEntry": true
+  },
+  "_contentScript.jsx-loader-CQlsxEOt.js": {
+    "file": "assets/contentScript.jsx-loader-CQlsxEOt.js",
+    "src": "_contentScript.jsx-loader-CQlsxEOt.js"
+  },
+  "_llm-DOu3i8x0.js": {
+    "file": "assets/llm-DOu3i8x0.js",
+    "name": "llm"
+  },
+  "_sparkles-BMFDy4I4.js": {
+    "file": "assets/sparkles-BMFDy4I4.js",
+    "name": "sparkles"
+  },
+  "index.html": {
+    "file": "popup.js",
+    "name": "popup",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_sparkles-BMFDy4I4.js",
+      "_llm-DOu3i8x0.js"
+    ],
+    "css": [
+      "assets/css-BJu1PX40.css"
+    ],
+    "assets": [
+      "assets/logo-DzLJ6G81.svg"
+    ]
+  },
+  "src/assets/logo.svg": {
+    "file": "assets/logo-DzLJ6G81.svg",
+    "src": "src/assets/logo.svg"
+  },
+  "src/background.js": {
+    "file": "assets/background.js-cOZBVycS.js",
+    "name": "background.js",
+    "src": "src/background.js",
+    "isEntry": true,
+    "imports": [
+      "_llm-DOu3i8x0.js"
+    ]
+  },
+  "src/contentScript.jsx": {
+    "file": "content.js",
+    "name": "content",
+    "src": "src/contentScript.jsx",
+    "isEntry": true,
+    "imports": [
+      "_sparkles-BMFDy4I4.js"
+    ]
+  },
+  "src/index.css": {
+    "file": "assets/css-BJu1PX40.css",
+    "src": "src/index.css",
+    "isEntry": true,
+    "names": [
+      "css.css"
+    ]
+  }
+}

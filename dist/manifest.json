@@ -1,0 +1,56 @@
+{
+  "manifest_version": 3,
+  "name": "WordlyAI — Word Counter & Free AI Writing Enhancer",
+  "short_name": "WordlyAI",
+  "version": "1.0.0",
+  "description": "All-in-one word & character counter with AI writing, grammar, SEO enhancer, readability, and text rewriting.",
+  "icons": {
+    "16": "image.png",
+    "32": "image.png",
+    "48": "image.png",
+    "128": "image.png"
+  },
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "WordlyAI — Word Counter & AI Enhancer"
+  },
+  "background": {
+    "service_worker": "service-worker-loader.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "assets/contentScript.jsx-loader-CQlsxEOt.js"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab",
+    "offscreen",
+    "tabs"
+  ],
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "resources": [
+        "offscreen.html",
+        "models/*",
+        "models/**/*",
+        "assets/sparkles-BMFDy4I4.js",
+        "content.js"
+      ],
+      "use_dynamic_url": false
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+  }
+}
